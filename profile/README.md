@@ -4,7 +4,7 @@ We are a casual game development company currently working on Big World. Current
 
 ## Join Us
 
-If you're looking to join us in game development then send an email with your application [here](gameshelf_studio+apply@protonmail.com). 
+If you're looking to join us in game development then send an email with your application here: gameshelf_studio+apply@protonmail.com. 
 You don't need a highly desirable CV or experience to do so. All you need is:
 
 - An interest in game development
